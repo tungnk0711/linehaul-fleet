@@ -1,0 +1,2 @@
+• Mục tiêu: Học viên nắm vững lệnh Git cơ bản và hiểu sâu sắc luồng làm việc nhóm (Pull, Push, Giải quyết Conflict, Pull Request).
+• Thiết lập Demo: 1 máy tính vật lý, 1 tài khoản GitHub, sử dụng VS Code và Git Bash/Terminal.
